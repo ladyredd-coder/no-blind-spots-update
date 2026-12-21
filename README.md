@@ -1,6 +1,8 @@
-# No Blind Spots: IT Certification Verification
+# Don't Book It Yet: IT Cert Verification Tracker
 
-## For IT workers who'd rather know than guess
+## Prove You Know It Before You Pay
+
+### Understanding starts where memorizing stops
 
 *Understanding starts where memorizing stops.*
 
