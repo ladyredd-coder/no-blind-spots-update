@@ -2,8 +2,6 @@
 
 ## Prove You Know It Before You Pay
 
-### Understanding starts where memorizing stops
-
 *Understanding starts where memorizing stops.*
 
 A free certification objectives tracker that asks the only study question that matters:
