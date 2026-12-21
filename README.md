@@ -43,13 +43,15 @@ No guessing what the objective means. Read it, test yourself, rate it, move on.
 
 ## How to use it
 
-1. Download [`no-blind-spots-cert-tracker.xlsx`](no-blind-spots-cert-tracker.xlsx) and open it in Excel, LibreOffice, or Google Sheets.
+1. Download [`no-blind-spots-cert-tracker.xlsx`](vscode/no-blind-spots-cert-tracker.xlsx) and open it in Excel, LibreOffice, or Google Sheets.
 2. Read **Start Here** (one page, no fluff).
 3. Pick your exam tab. For each objective, read **What it really covers** first, then pick a rating from the dropdown.
 4. Answer **Can I explain it?** Yes or No. If it's a yes, prove it in **My explanation**.
 5. Attack the **0s and 1s in the heaviest domains first**. A 1 in a 28% domain matters more than a 1 in an 11% domain.
 6. Use the column filter arrows to view only your 0s and 1s, or drill into one domain at a time.
 7. Check the **Dashboard**. It counts itself as you rate: how many 0/1/2/3 per exam, and your percent at 2 or better.
+8. Use **Study Planner** for domain-weighted readiness and due-review counts. In **Study Queue**, filter **Focus** to `Study` and sort **Priority score** high to low. Review dates use 1, 3, 7, or 14 days after the last-studied date for ratings 0, 1, 2, or 3.
+9. In **Source Tracker**, enter each official objectives URL and last-verified date. It shows **Not checked** until both are entered, then **Review due** when the date is more than 365 days old.
 
 Be honest with the ratings. Nobody's grading the spreadsheet. They're grading the exam.
 
@@ -60,6 +62,9 @@ Be honest with the ratings. Nobody's grading the spreadsheet. They're grading th
 | **Start Here** | The idea, the scale, and the study rule |
 | **Pick Your Path** | Entry/support, networking/sysadmin, cloud, cybersecurity — plus a cost and renewal comparison |
 | **Dashboard** | Live counts and percent at 2 or better, per exam |
+| **Study Planner** | Domain-weighted readiness and objectives due for review |
+| **Study Queue** | Filterable objective list with low-rating priorities and review dates |
+| **Source Tracker** | Exam codes, official outline URLs, and freshness status |
 | **Google IT Support** | Google IT Support Professional — 28 topics, 5 courses, no proctored final |
 | **A+ Core 1 / Core 2** | CompTIA A+ (220-1201 / 220-1202) — 27 + 36 objectives |
 | **Linux Essentials** | LPI Linux Essentials (010-160) — 19 objectives |
